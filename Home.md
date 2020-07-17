@@ -2,7 +2,7 @@
 
 # Team Structure and Roles
 
-*  Haozhuo&emsp;Zhang&emsp;u6632727 - * Major Coding, Orgniser*
+*  Haozhuo&emsp;Zhang&emsp;u6632727 - *Major Coding, Orgniser*
 *  Youshang&ensp;Wang&emsp; u6646184 - *Test Writer, Bug Detector, Meeting-note taker*
 *  Pengbo&emsp;&ensp;Wei&emsp;&emsp; u6547246 - *Team leader,Help Page Code, Morale builder, Graphics rendering, Tricky Code Thinker&Writer*
 *  Yu&emsp;&emsp;&emsp;&emsp;Zhang&emsp;u6609592 - *Choreman, UI editer, Tester*
