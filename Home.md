@@ -16,19 +16,19 @@ The process and ideas about our development is in the Design page. So here, I am
 
 **Major Functionalities:**
 1. Scientific keyboard support: Including (trigonometric functions, log, exponential, pi and etc.)
-![1_a](6b578f7f2fd30baf35d89afe5a801cfa/1_a.png)
+![1_a](1_a.png)
 
 
 2. Parsing & execution equation with brackets: Apparently, we only have one type of bracket, which is enough for all sorts of calculation.
-![2_a](2c7bc05b8eded282fdc5c384b66064f6/2_a.png)
+![2_a](2_a.png)
 
 
 3. Equation editing: After a calculation by pressing the “Res” button, the original expression will not be deleted, instead, we will have a separate textview to show the result, which makes the former expression still be editable. If with the same expression, and press the “Res” again, the result will then become the expression.
-![3_a](52d0cd15c1d9d50fdfa15472eda33489/3_a.png)
+![3_a](3_a.png)
 
-![3_b](49cf2b58952989d19c51933d2398ff74/3_b.png)
+![3_b](3_b.png)
 
-![3_c](e4d7405b63f7ad12ac150b1527c23c56/3_c.png)
+![3_c](3_c.png)
 
 
 4. Defining function: By using the menu on the top-right corner in the landscape vision, users can create self-defined functions.
@@ -42,19 +42,19 @@ The process and ideas about our development is in the Design page. So here, I am
 5. Saving and loading functions: Defined function will still be available after shutting down the app or even the operating system.
 ![5_a](5_a.png)
 
-![5_b](2757489a80c4efbe4adf7b1a2cb90389/5_b.png)
+![5_b](5_b.png)
 
-![5_c](c5dcd4ea87e94ba0fb11812b45cb8735/5_c.png)
+![5_c](5_c.png)
 
-![5_d](c71b3defbf82deabb09d680163fb52e0/5_d.png)
+![5_d](5_d.png)
 
-![5_e](a24f64e4eeb6034691b77490eb20a36d/5_e.png)
+![5_e](5_e.png)
 
 
 6. Function plots: By the format of “y=…” or “z=…”in the landscape vision, the calculator will automatically graph the function with a graph that is zoomable. 
-![6_a](0221dd3360eca693ae59768cfc82807c/6_a.png)
+![6_a](6_a.png)
 
-![6_b](61337dda3ffeefb795932c0198c45a3f/6_b.png)
+![6_b](6_b.png)
 
 
 **Additional Features:**
