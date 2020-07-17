@@ -32,15 +32,15 @@ The process and ideas about our development is in the Design page. So here, I am
 
 
 4. Defining function: By using the menu on the top-right corner in the landscape vision, users can create self-defined functions.
-![4_a](3d680d261d90935894af0f1486804184/4_a.png)
+![4_a](4_a.png)
 
-![4_b](8ac2e6422771ebc8e3c02cd5a633b585/4_b.png)
+![4_b](4_b.png)
 
-![4_c](daf2a8c5b9b54782768545e6b603a99b/4_c.png)
+![4_c](4_c.png)
 
 
 5. Saving and loading functions: Defined function will still be available after shutting down the app or even the operating system.
-![5_a](77ade697371027ec19e3fcb7efda4d3f/5_a.png)
+![5_a](5_a.png)
 
 ![5_b](2757489a80c4efbe4adf7b1a2cb90389/5_b.png)
 
